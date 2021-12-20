@@ -14,7 +14,7 @@ Detaljnije mogućnosti aplikacije:
 * Mogućnost učlanivanja u vip club agencije, što omogućava niz pogodnosti
 * Istaknuti kontakti, profili na društvenim mrežama,...
 
-Rado će biti implementirati i druge mogućnosti u zavisnosti od želja korisnika(demonstratora). <br/>
+Rado će biti implementirane i druge mogućnosti u zavisnosti od želja korisnika(demonstratora). <br/>
 Primjeri stranica turističkih agencija (kako sam otprilike zamislio): <br/>
 [Primjer 1](https://letsgo.ba/)<br/>
 [Primjer 2](https://www.solazur.ba/)<br/>
