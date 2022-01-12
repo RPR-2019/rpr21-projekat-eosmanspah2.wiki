@@ -20,3 +20,5 @@ Primjeri stranica turističkih agencija (kako sam otprilike zamislio): <br/>
 [Primjer 2](https://www.solazur.ba/)<br/>
 [Primjer 3](https://www.relaxtours.com/)
 
+Dodajte printanje nekog izvjestaja(informacije o putovanju za korisnika ili rezervacije putovanja za administratora). Aplikacija treba da podrzava bosanski i engleski.
+
